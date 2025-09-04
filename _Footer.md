@@ -1,2 +1,2 @@
 ## All Pages:
-See 
+See [Setup Instructions](Setup Instructions) to run locally.
