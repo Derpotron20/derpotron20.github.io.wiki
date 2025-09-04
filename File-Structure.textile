@@ -1,0 +1,20 @@
+File Structure Diagram  
+Economics-Stats-Website/  
+*  assets/
+* src/
+  ** main.css
+  ** dynamic-loading/
+    *** navbar.js
+    *** def.js
+    *** stat.js
+  ** components/
+    *** navbar.html
+    *** defs/
+      **** 
+      **** 
+    *** stats/
+* README.md
+* index.html
+* definitions.html
+* stats.html
+* local_server.py
