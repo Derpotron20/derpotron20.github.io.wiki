@@ -1,22 +1,31 @@
 File Structure Diagram  
-Economics-Stats-Website/  
-*  assets/
-* src/
+Economics-Stats-Website:  
+*  assets:
+* src:
   ** main.css
-  ** dynamic-loading/
+  ** dynamic-loading:
     *** navbar.js
     *** def.js
     *** stat.js
-  ** components/
+  ** components:
     *** navbar.html
-    *** defs/
-      **** 
-      **** 
-      **** 
-      **** 
-      **** 
-      **** 
-    *** stats/
+    *** defs:
+      **** cons_busi.html
+      **** current.html
+      **** finance.html
+      **** gov.html
+      **** intro.html
+      **** labour.html
+      **** markets.html
+    *** stats:
+      **** abs.html
+      **** budget.html
+      **** cashrate.html
+      **** consumer.html
+      **** gdp-annual.html
+      **** gdp-quarter.html
+      **** gdp-total.html
+      **** rba.html
 * README.md
 * index.html
 * definitions.html
