@@ -1,5 +1,10 @@
-## Short-term
+## Consistent-Maintenance
 * More statistics that show valuable data.  
-## Long-term
-* Adding definitions that are relevant, and cycling definitions in "current" category.   
-* Adding a form system to collect ideas/complaints.
+* Updating statistics whenever relevant (monthly/quarterly/annually).
+* Adding definitions that are relevant, and cycling definitions in "current" category.  
+
+## Short-term
+
+## Long-term  
+* Form system to collect ideas/complaints.  
+* Login/User system?
