@@ -7,5 +7,5 @@
 * Quizzes with auto-marked stats and self-marked definitions.
 
 ## Long-term  
-* Form system to collect ideas/complaints.  
-* Login/User system?
+* Login/User system
+* Ads
