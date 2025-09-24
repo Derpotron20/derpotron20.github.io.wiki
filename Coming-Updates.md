@@ -1,5 +1,4 @@
 ## Short-term
-* Quizzes with auto-marked stats and self-marked definitions.
 
 ## Long-term  
 * Login/User system
