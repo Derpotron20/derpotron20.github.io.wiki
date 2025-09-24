@@ -1,8 +1,9 @@
 ## Short-term
+* Dark-mode.
 
 ## Long-term  
-* Login/User system
-* Ads
+* Login/User system.
+* Ads.
 
 ## Maintenance
 * More statistics that show valuable data.  
