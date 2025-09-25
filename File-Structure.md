@@ -17,7 +17,7 @@
 
 
 ## Structure for Dynamic HTML files.
-The dynamic HTML files below are structured as shown below, and loaded in by the corresponding JavaScript file.  
+The standard dynamic HTML files below are structured as shown below, and loaded in by the corresponding JavaScript file.  
 
 `stats`:  
 
@@ -34,5 +34,28 @@ The dynamic HTML files below are structured as shown below, and loaded in by the
 <ul>
     <li>Term:</li>
     <p class="list">Definition.</p>
+</ul>
+```
+  
+There are other possible combinations for `<li></li>` including:  
+`image`:
+```html
+<li>Main Text:</li>
+<p class="list">Secondary Text</p>
+<a href="link/to/image.page" target="_blank"><img src="Image/storage.jpeg" alt="Alternate text"></a>
+```
+
+Secondary List  
+`base`:
+```html
+<div id="winners-losers"></div>
+```
+`linked`:
+```html
+<li>Secondary List Name:</li>
+<ul class="secondary">
+    <li>Element 1</li>
+    <li>Element 2</li>
+    <li>etc.</li>
 </ul>
 ```
